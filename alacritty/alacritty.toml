@@ -26,8 +26,8 @@ opacity = 0.8
 option_as_alt = "Both"
 
 [window.dimensions]
-columns = 120
-lines = 35
+columns = 260
+lines = 53
 
 [window.padding]
 x = 10
