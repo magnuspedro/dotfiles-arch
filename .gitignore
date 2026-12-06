@@ -5,3 +5,6 @@ backup-*/
 # arquivos de editor/sistema
 *.swp
 .DS_Store
+
+# binários baixados em tempo de instalação
+*.wasm

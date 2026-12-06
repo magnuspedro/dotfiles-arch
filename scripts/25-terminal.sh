@@ -4,7 +4,7 @@
 set -euo pipefail
 DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-sudo pacman -S --needed --noconfirm tmux alacritty mise ttf-hack-nerd
+sudo pacman -S --needed --noconfirm tmux zellij alacritty mise ttf-hack-nerd
 
 link() { # link <origem no repo> <destino>
   local src="$1" dst="$2"
@@ -19,4 +19,12 @@ link() { # link <origem no repo> <destino>
 
 link "$DOTFILES/tmux/tmux.conf"   "$HOME/.tmux.conf"
 link "$DOTFILES/alacritty"        "$HOME/.config/alacritty"
+link "$DOTFILES/zellij/config.kdl"  "$HOME/.config/zellij/config.kdl"
+link "$DOTFILES/zellij/layouts"     "$HOME/.config/zellij/layouts"
 chmod +x "$DOTFILES/tmux/battery.sh"
+
+mkdir -p "$DOTFILES/zellij/plugins"
+if [[ ! -f "$DOTFILES/zellij/plugins/gruvbox-bar.wasm" ]]; then
+  curl -fsSL "https://github.com/magnuspedro/zellij-gruvbox-bar/releases/latest/download/gruvbox-bar.wasm" \
+    -o "$DOTFILES/zellij/plugins/gruvbox-bar.wasm"
+fi

@@ -23,7 +23,7 @@ Os scripts são idempotentes: pode rodar mais de uma vez.
 | `packages/aur.txt`, `aur-theme.txt`, `aur-gaming.txt`, `aur-dock.txt` | Pacotes do AUR (via yay) |
 | `scripts/15-bluetooth.sh` | habilita o serviço Bluetooth (bluez, bluedevil) |
 | `scripts/20-zsh.sh` | zsh, plugins, `~/.zshrc`, shell padrão |
-| `scripts/25-terminal.sh` | tmux, alacritty, mise, fonte Hack; links das configs |
+| `scripts/25-terminal.sh` | tmux, zellij (com [zellij-gruvbox-bar](https://github.com/magnuspedro/zellij-gruvbox-bar)), alacritty, mise, fonte Hack; links das configs |
 | `scripts/30-mise.sh` | linguagens via mise (`mise/config.toml`: Go e Rust, com o cargo) |
 | `scripts/35-git.sh` | identidade global do git |
 | `scripts/40-nvim.sh` | neovim + config (github.com/magnuspedro/nvim) |
@@ -38,7 +38,7 @@ Os scripts são idempotentes: pode rodar mais de uma vez.
 
 ## Estrutura
 
-    alacritty/  atac/  mise/  tmux/  zsh/  xcompose/   configs, ligadas por symlink no $HOME
+    alacritty/  atac/  mise/  tmux/  zellij/  zsh/  xcompose/   configs, ligadas por symlink no $HOME
     plasma/look-and-feel/                  tema global Gruvbox (copiado para ~/.local/share/plasma)
     latte/                                 layout da dock do Latte
     icons/                                 logo do Arch em amarelo Gruvbox
