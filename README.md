@@ -33,13 +33,14 @@ Os scripts são idempotentes: pode rodar mais de uma vez.
 | `scripts/65-theme.sh` | tema Gruvbox Dark no KDE: cores (com `Complementary`, que a lock screen usa), ícones, cursor, Kvantum, GTK, wallpaper, splash e lock screen |
 | `scripts/66-window-buttons.sh` | botões de janela estilo macOS nas cores Gruvbox (tema Aurorae gerado do WhiteSur-kde) |
 | `scripts/70-desktops.sh` | 5 áreas de trabalho virtuais |
-| `scripts/80-panel.sh` | barra de menu no topo (logo do Arch, menu global) e Overview em Ctrl+↑ |
-| `scripts/85-latte.sh` | dock estilo Mac com Latte (zoom parabólico, esconde sozinha); layout em `latte/` |
+| `scripts/80-panel.sh` | barra de menu no topo (logo do Arch, menu global), dock do Plasma estilo Mac embaixo (flutuante, centralizada, esconde sozinha, apps de todas as áreas) e Overview em Ctrl+↑ |
+| `scripts/85-latte.sh` | alternativa: dock com Latte (zoom parabólico); layout em `latte/`. Não use junto com a dock do `80-panel.sh` |
 
 ## Estrutura
 
     alacritty/  atac/  mise/  tmux/  zellij/  zsh/  xcompose/   configs, ligadas por symlink no $HOME
     plasma/look-and-feel/                  tema global Gruvbox (copiado para ~/.local/share/plasma)
+    plasma/desktoptheme/gruvbox-dock/      tema do Plasma: gruvbox com ponto embaixo dos apps abertos na dock (gerado por make-tasks-svg.py)
     latte/                                 layout da dock do Latte
     icons/                                 logo do Arch em amarelo Gruvbox
     packages/                               listas de pacotes (uma por tema)

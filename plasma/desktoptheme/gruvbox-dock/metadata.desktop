@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=Gruvbox Dock
+Comment=Gruvbox com ponto embaixo dos apps abertos na dock (estilo Mac)
+X-KDE-PluginInfo-Author=magnus
+X-KDE-PluginInfo-Name=gruvbox-dock
+X-KDE-PluginInfo-Version=0.1
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=5.0
+
+[Settings]
+FallbackTheme=gruvbox
+
+[ContrastEffect]
+enabled=true
+contrast=0.2
+intensity=0.4
+saturation=1.7

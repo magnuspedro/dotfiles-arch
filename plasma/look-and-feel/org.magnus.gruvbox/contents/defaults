@@ -8,7 +8,7 @@ ColorScheme=GruvboxDark
 Theme=Colloid-Gruvbox-Dark
 
 [plasmarc][Theme]
-name=gruvbox
+name=gruvbox-dock
 
 [Wallpaper]
 Image=Gruvbox

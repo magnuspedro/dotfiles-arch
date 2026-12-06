@@ -14,7 +14,7 @@ CURSOR=Bibata-Modern-Classic-Gruvbox
 KVANTUM=Gruvbox
 GTK=gruvbox-dark-gtk
 LAF=org.magnus.gruvbox
-PLASMA_THEME=gruvbox
+PLASMA_THEME=gruvbox-dock   # gruvbox com ponto embaixo dos apps abertos na dock, estilo Mac (plasma/desktoptheme/)
 
 SHARE="$HOME/.local/share"
 BASE_SCHEME=/usr/share/color-schemes/Gruvbox.colors      # do pacote kde-gruvbox-git
@@ -82,6 +82,11 @@ rm -rf "$SHARE/icons/Gruvbox-Plus-Blue"   # tema local antigo, não é mais usad
 rm -rf "$LAF_DIR"
 mkdir -p "$(dirname "$LAF_DIR")"
 cp -r "$DOTFILES/plasma/look-and-feel/$LAF" "$LAF_DIR"
+# Tema do Plasma "gruvbox-dock": só troca widgets/tasks.svg (ponto embaixo dos apps abertos, estilo Mac);
+# todo o resto vem do gruvbox via FallbackTheme.
+rm -rf "$SHARE/plasma/desktoptheme/$PLASMA_THEME"
+mkdir -p "$SHARE/plasma/desktoptheme"
+cp -r "$DOTFILES/plasma/desktoptheme/$PLASMA_THEME" "$SHARE/plasma/desktoptheme/"
 cp "$SCHEME_OUT" "$LAF_DIR/contents/colors"
 mkdir -p "$LAF_DIR/contents/splash/images" "$LAF_DIR/contents/previews"
 cp "$DOTFILES/icons/arch-gruvbox.svg" "$LAF_DIR/contents/splash/images/arch.svg"
