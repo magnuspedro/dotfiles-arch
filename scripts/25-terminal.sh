@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# DESC: tmux, alacritty, mise e fonte Hack Nerd + links das configs
+# DESC: tmux, zellij, alacritty, mise e fonte Hack Nerd + links das configs
 # Requer sudo.
 set -euo pipefail
 DOTFILES="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -21,6 +21,7 @@ link "$DOTFILES/tmux/tmux.conf"   "$HOME/.tmux.conf"
 link "$DOTFILES/alacritty"        "$HOME/.config/alacritty"
 link "$DOTFILES/zellij/config.kdl"  "$HOME/.config/zellij/config.kdl"
 link "$DOTFILES/zellij/layouts"     "$HOME/.config/zellij/layouts"
+link "$DOTFILES/tmux/battery.sh"    "$HOME/.local/bin/dotfiles-battery"
 chmod +x "$DOTFILES/tmux/battery.sh"
 
 mkdir -p "$DOTFILES/zellij/plugins"
