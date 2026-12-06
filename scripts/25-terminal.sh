@@ -28,3 +28,15 @@ if [[ ! -f "$DOTFILES/zellij/plugins/gruvbox-bar.wasm" ]]; then
   curl -fsSL "https://github.com/magnuspedro/zellij-gruvbox-bar/releases/latest/download/gruvbox-bar.wasm" \
     -o "$DOTFILES/zellij/plugins/gruvbox-bar.wasm"
 fi
+
+ZELLIJ_PERMS="$HOME/.cache/zellij/permissions.kdl"
+mkdir -p "$(dirname "$ZELLIJ_PERMS")"
+if ! grep -Fq "$DOTFILES/zellij/plugins/gruvbox-bar.wasm" "$ZELLIJ_PERMS" 2>/dev/null; then
+  cat >> "$ZELLIJ_PERMS" <<EOF
+"$DOTFILES/zellij/plugins/gruvbox-bar.wasm" {
+    ReadApplicationState
+    RunCommands
+    ChangeApplicationState
+}
+EOF
+fi
