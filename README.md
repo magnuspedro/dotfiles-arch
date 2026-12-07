@@ -32,8 +32,8 @@ Os scripts são idempotentes: pode rodar mais de uma vez.
 | `scripts/60-defaults.sh` | alacritty como terminal padrão |
 | `scripts/65-theme.sh` | tema Gruvbox Dark no KDE: cores (com `Complementary`, que a lock screen usa), ícones, cursor, Kvantum, GTK, wallpaper, splash e lock screen |
 | `scripts/66-window-buttons.sh` | botões de janela estilo macOS nas cores Gruvbox (tema Aurorae gerado do WhiteSur-kde) |
-| `scripts/70-desktops.sh` | 5 áreas de trabalho virtuais |
-| `scripts/80-panel.sh` | barra de menu no topo (logo do Arch, menu global), dock do Plasma estilo Mac embaixo (flutuante, centralizada, esconde sozinha, apps de todas as áreas) e Overview em Ctrl+↑ |
+| `scripts/70-desktops.sh` | 5 áreas de trabalho virtuais; Ctrl ou Meta+←/→ troca de área (Meta+setas não encaixa janelas) |
+| `scripts/80-panel.sh` | barra de menu no topo (logo do Arch, menu global), dock do Plasma estilo Mac embaixo (flutuante, centralizada, esconde sozinha, apps de todas as áreas) e Overview em Ctrl+↑ ou Meta+↑ |
 | `scripts/85-latte.sh` | alternativa: dock com Latte (zoom parabólico); layout em `latte/`. Não use junto com a dock do `80-panel.sh` |
 
 ## Estrutura
